@@ -46,7 +46,7 @@ python3 -m http.server 8000
 
 Depois abra http://localhost:8000 no navegador. Também funciona abrindo o arquivo `dist/index.html` direto no navegador, mas o ideal é servir por HTTP.
 
-> É preciso estar online: a cotação vem da API e os ícones e o logo são carregados de CDNs externas.
+> É preciso estar online: a cotação vem da API e os ícones são carregados de CDN externa.
 
 ## Estrutura de arquivos
 
@@ -64,6 +64,5 @@ conversor-de-moedas/
 
 - Converte **somente de BRL para USD ou EUR** — não há outras moedas nem conversão inversa.
 - As taxas de fallback (0,18 USD e 0,16 EUR) são valores fixos e ficam desatualizadas com o tempo; o resultado nesse caso é apenas aproximado.
-- A imagem do logo (`title.png`, hospedada no Postimg) está fora do ar e aparece como "image not found" na demo — o conversor funciona normalmente sem ela.
 - O `index.html` tem estrutura HTML duplicada (dois `<html>`/`<body>`, resto de exportação do CodePen) e referencia um `styles.css` inexistente além do `style.css` correto; funciona no navegador, mas o arquivo precisa de limpeza.
 - Projeto de estudo: sem testes automatizados.
