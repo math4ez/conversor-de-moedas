@@ -66,3 +66,7 @@ conversor-de-moedas/
 - As taxas de fallback (0,18 USD e 0,16 EUR) são valores fixos e ficam desatualizadas com o tempo; o resultado nesse caso é apenas aproximado.
 - O `index.html` tem estrutura HTML duplicada (dois `<html>`/`<body>`, resto de exportação do CodePen) e referencia um `styles.css` inexistente além do `style.css` correto; funciona no navegador, mas o arquivo precisa de limpeza.
 - Projeto de estudo: sem testes automatizados.
+
+## Licença
+
+© 2026 Matheus Brasil. Todos os direitos reservados. Este código é disponibilizado apenas para visualização no portfólio; não é permitido copiar, usar, modificar ou redistribuir sem autorização prévia.
